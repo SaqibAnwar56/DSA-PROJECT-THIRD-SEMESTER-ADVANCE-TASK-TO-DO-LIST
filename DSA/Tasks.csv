@@ -1,0 +1,21 @@
+TaskID,Name,Description,DueDate,Priority
+T1,Math Homework,Solve all exercises,2025-10-10,High
+T2,Gym,Leg day,2025-10-05,Medium
+T3,DSA Project,Complete project,2025-10-15,High
+T4,Clean Room,Dust and vacuum,2025-10-08,Low
+T5,Read Book,Finish DSA chapter,2025-10-12,Medium
+T6,Buy Groceries,Get milk and bread,2025-10-04,High
+T7,Doctor Appointment,Checkup with dentist,2025-10-07,High
+T8,Call Friend,Catch up on weekend,2025-10-09,Low
+T9,Write Notes,Complete lecture 5 notes,2025-10-06,Medium
+T10,Practice Coding,Arrays & LinkedLists,2025-10-11,High
+T11,Submit Assignment,DSA Lab assignment,2025-10-13,High
+T12,Go Running,Morning run 5km,2025-10-05,Medium
+T13,Plan Trip,Book tickets for vacation,2025-10-14,Low
+T14,Do Laundry,Washing clothes,2025-10-06,Low
+T15,Clean Laptop,Remove junk files,2025-10-07,Medium
+T16,Watch Lecture,DSA Lecture 6,2025-10-08,Medium
+T17,Visit Library,Return borrowed books,2025-10-09,High
+T18,Organize Desk,Arrange books and notes,2025-10-10,Low
+T19,Study Graphs,Revise BFS & DFS,2025-10-12,High
+T20,Project Meeting,Discuss module integration,2025-10-11,High
