@@ -5,8 +5,6 @@ import java.io.IOException;
 import java.time.LocalDate;
 import java.util.*;
 
-import java.util.*;
-
 public class Main {
     public static void main(String[] args) {
 
@@ -17,7 +15,7 @@ public class Main {
         Stack taskStack=new Stack();
         Node taskList= null;
 
-        try (BufferedReader br = new BufferedReader(new FileReader("src/Tasks.csv"))) {
+        try (BufferedReader br = new BufferedReader(new FileReader("Tasks.csv"))) {
             String line;
             boolean firstLine = true;
             while ((line = br.readLine()) != null) {
